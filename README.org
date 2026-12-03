@@ -1,0 +1,18 @@
+#+TITLE: An Introduction to Myself?
+#+AUTHOR: Javin Ruskyll
+
+** Hi, Javin's Here
+
+I am a novice software developer, learning [[https://rust-lang.org/][Rust]] and also game development. I use [[https://artixlinux.org/][Artix Linux]] as my daily-driver with [[https://hypr.land/][Hyprland]] and many more open source software.
+
+I like [[https://ziglang.org/][Zig]] as my direct C-compatible language.
+
+** My Projects
+
+I am working on [[https://github.com/Javinrus/Slackmesh-Lite][Slackmesh Lite]], an open source game made in LÖVE.
+
+It is still pretty much WIP.
+
+** Extra
+
+Well, no.
