@@ -3,14 +3,16 @@
 
 I am a novice software developer, learning [[https://rust-lang.org/][Rust]] and also game development. I use [[https://artixlinux.org/][Artix Linux]] as my daily-driver with [[https://hypr.land/][Hyprland]] and many more open source software.
 
-I like [[https://ziglang.org/][Zig]] as my direct C-compatible language.
+I like [[https://ziglang.org/][Zig]] as my direct C-compatible language. Also an [[https://orgmode.org/][Org Mode]] enjoyer, it's versatile and I like that.
 
 ** My Projects
 
 I am working on [[https://github.com/Javinrus/Slackmesh-Lite][Slackmesh Lite]], an open source game made in LÖVE.
 
-It is still pretty much WIP, so don't expect it to be playable yet.
+It is still pretty much WIP, so don't expect something playable yet.
 
 ** Extra Stuffs
 
-Well, no.
+Well, no. Feel free to revisit anytime though.
+
+Have a great day!
